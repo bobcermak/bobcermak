@@ -56,7 +56,7 @@ text,tspan{white-space:pre}
 <tspan x="390" y="430" class="cc">. </tspan>
 <tspan x="390" y="450">- GitHub Stats <tspan class="cc">---------------------------------------------</tspan></tspan>
 <tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">18</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">1</tspan>
-<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">1,154</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">2</tspan>
+<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">1,185</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">2</tspan>
 <tspan x="390" y="510" class="cc">. </tspan><tspan class="key">PRs</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">0</tspan> | <tspan class="key">Issues</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">38</tspan>
 </text>
 </svg>
