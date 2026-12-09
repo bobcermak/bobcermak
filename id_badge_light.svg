@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'SF Mono',Menlo,monospace" width="985px" height="530px" font-size="16px">
 <defs><style>
 @font-face{src:local('Consolas'),local('Consolas Bold');font-family:'ConsolasFallback';font-display:swap;size-adjust:109%}
-.key{fill:#b8794a}.value{fill:#4f63b0}.cc{fill:#cfcdcb}.user{fill:#6f86d6}.host{fill:#4f8a57}
+.key{fill:#4f8a57}.value{fill:#1f5f2a}.cc{fill:#c3d6bf}.user{fill:#2f7a3a}.host{fill:#5f9a66}
 text,tspan{white-space:pre}
 </style></defs>
-<rect width="985px" height="530px" fill="#fafaf8" rx="15" stroke="#e6e4e2" stroke-width="1"/>
-<text x="15" y="30" fill="#6f5fa0">
+<rect width="985px" height="530px" fill="#f6faf5" rx="15" stroke="#dbe8d8" stroke-width="1"/>
+<text x="15" y="30" fill="#3f7f4a">
 <tspan x="15" y="30">=&#160;&#160;&#160;&#160;&#160;&#160;-:%@@@%%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan>
 <tspan x="15" y="50">=-=&#160;&#160;&#160;&#160;.+&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%%&#160;&#160;&#160;&#160;%&#160;&#160;&#160;&#160;&#160;&#160;%%%%%%</tspan>
 <tspan x="15" y="70">=.&#160;..::.&#160;@%&#160;%@@&#160;%%@@@@&#160;&#160;*&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan>
@@ -32,7 +32,7 @@ text,tspan{white-space:pre}
 <tspan x="15" y="490">.......::::::::...&#160;&#160;=-=**&#160;*+&#160;&#160;=:--:-</tspan>
 <tspan x="15" y="510">......:++****=-...&#160;-+-=+**+&#160;@&#160;*=-::-</tspan>
 </text>
-<text x="390" y="30" fill="#111111">
+<text x="390" y="30" fill="#14261a">
 <tspan x="390" y="30"><tspan class="user">bob</tspan>@<tspan class="host">cermak</tspan> <tspan class="cc">-------------------------------------------------</tspan></tspan>
 <tspan x="390" y="50" class="cc">. </tspan>
 <tspan x="390" y="70" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">Windows 11</tspan>
@@ -56,7 +56,7 @@ text,tspan{white-space:pre}
 <tspan x="390" y="430" class="cc">. </tspan>
 <tspan x="390" y="450">- GitHub Stats <tspan class="cc">---------------------------------------------</tspan></tspan>
 <tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">18</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">1</tspan>
-<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">1,153</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">2</tspan>
+<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">1,154</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">2</tspan>
 <tspan x="390" y="510" class="cc">. </tspan><tspan class="key">PRs</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">0</tspan> | <tspan class="key">Issues</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">38</tspan>
 </text>
 </svg>
