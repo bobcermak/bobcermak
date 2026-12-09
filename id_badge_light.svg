@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'SF Mono',Menlo,monospace" width="985px" height="530px" font-size="16px">
+<defs><style>
+@font-face{src:local('Consolas'),local('Consolas Bold');font-family:'ConsolasFallback';font-display:swap;size-adjust:109%}
+.key{fill:#b8794a}.value{fill:#4f63b0}.cc{fill:#cfcdcb}.user{fill:#6f86d6}.host{fill:#4f8a57}
+text,tspan{white-space:pre}
+</style></defs>
+<rect width="985px" height="530px" fill="#fafaf8" rx="15" stroke="#e6e4e2" stroke-width="1"/>
+<text x="15" y="30" fill="#6f5fa0">
+<tspan x="15" y="130">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.=&#160;&#160;=.</tspan>
+<tspan x="15" y="150">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;*##*</tspan>
+<tspan x="15" y="170">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;..&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;--</tspan>
+<tspan x="15" y="190">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%@@@@@*.&#160;&#160;&#160;.*@@@@%:</tspan>
+<tspan x="15" y="210">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@#=+@@#&#160;&#160;.@@@+==%=</tspan>
+<tspan x="15" y="230">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@+&#160;&#160;#@%&#160;&#160;#@@.</tspan>
+<tspan x="15" y="250">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@%#%@@:&#160;.@@*</tspan>
+<tspan x="15" y="270">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@@%%@@=&#160;.@@+</tspan>
+<tspan x="15" y="290">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@+&#160;&#160;=@@.&#160;@@#</tspan>
+<tspan x="15" y="310">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%@+&#160;&#160;=@@:&#160;+@@=&#160;&#160;&#160;..</tspan>
+<tspan x="15" y="330">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@@@@@@#&#160;&#160;&#160;*@@@%%@=</tspan>
+<tspan x="15" y="350">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;+****+-&#160;&#160;&#160;&#160;&#160;-*#%#+.</tspan>
+</text>
+<text x="390" y="30" fill="#111111">
+<tspan x="390" y="30"><tspan class="user">bob</tspan>@<tspan class="host">cermak</tspan> <tspan class="cc">-------------------------------------------------</tspan></tspan>
+<tspan x="390" y="50" class="cc">. </tspan>
+<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">Windows 11</tspan>
+<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Open for freelance projects</tspan>
+<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">bobcermak.cz</tspan>
+<tspan x="390" y="130" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Full-Stack Developer | Freelancer</tspan>
+<tspan x="390" y="150" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">VS Code + Claude Code</tspan>
+<tspan x="390" y="170" class="cc">. </tspan>
+<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">TypeScript, C#, Python, SQL</tspan>
+<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Frameworks</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">Next.js, React Native, .NET</tspan>
+<tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">Czech, English</tspan>
+<tspan x="390" y="250" class="cc">. </tspan>
+<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Software</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">AI agents, Raspberry Pi, UI</tspan>
+<tspan x="390" y="290" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">drones, snowboarding, hockey</tspan>
+<tspan x="390" y="310" class="cc">. </tspan>
+<tspan x="390" y="330">- Contact <tspan class="cc">--------------------------------------------------</tspan></tspan>
+<tspan x="390" y="350" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">bob.cermak.dev@gmail.com</tspan>
+<tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">bobcermak.cz</tspan>
+<tspan x="390" y="390" class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> ........................................ </tspan><tspan class="value">bobcermak</tspan>
+<tspan x="390" y="410" class="cc">. </tspan><tspan class="key">Based</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">Liberec, Czechia</tspan>
+<tspan x="390" y="430" class="cc">. </tspan>
+<tspan x="390" y="450">- GitHub Stats <tspan class="cc">---------------------------------------------</tspan></tspan>
+<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">18</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">-</tspan>
+<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">-</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">2</tspan>
+<tspan x="390" y="510" class="cc">. </tspan><tspan class="key">PRs</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">-</tspan> | <tspan class="key">Issues</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">-</tspan>
+</text>
+</svg>
