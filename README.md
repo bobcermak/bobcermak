@@ -69,7 +69,10 @@ Full-stack developer and IT student from Liberec, Czechia. I turn ideas into rea
 ### 🏙️ My GitHub City
 
 <div align="center">
-  <img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="isometric 3D city" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+    <img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="isometric 3D city" />
+  </picture>
 </div>
 
 ---

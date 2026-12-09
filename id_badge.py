@@ -43,11 +43,11 @@ CONTACT = [
 ]
 
 THEMES = {
-    # palette from bobcermak.cz
-    "dark": dict(bg="#111111", border="#262626", text="#e6e4e2", user="#cebeec", host="#8ab98f",
-                 key="#f3ccb2", val="#96ace8", sep="#4a4847", ascii="#cebeec"),
-    "light": dict(bg="#fafaf8", border="#e6e4e2", text="#111111", user="#6f86d6", host="#4f8a57",
-                  key="#b8794a", val="#4f63b0", sep="#cfcdcb", ascii="#6f5fa0"),
+    # green palette
+    "dark": dict(bg="#0f1411", border="#22302a", text="#e3ece5", user="#c5e384", host="#8ab98f",
+                 key="#7fcf8a", val="#c5e384", sep="#34473b", ascii="#8ab98f"),
+    "light": dict(bg="#f6faf5", border="#dbe8d8", text="#14261a", user="#2f7a3a", host="#5f9a66",
+                  key="#4f8a57", val="#1f5f2a", sep="#c3d6bf", ascii="#3f7f4a"),
 }
 
 
