@@ -20,7 +20,7 @@ USER = "bobcermak"
 # Fill in (year, month, day) to show "Uptime" as your age, otherwise "Status" is shown.
 BIRTHDATE = None
 
-LINE = 58  # characters per info row
+LINE = 97  # characters per info row (full card width)
 # ASCII portrait grid: 72 x 55 chars in a 355 x 495 px box
 ART_COLS, ART_ROWS, ART_W, ART_LH, ART_FS = 72, 55, 355, 9, 8.2
 
@@ -209,7 +209,6 @@ def row(key, val, total):
 
 def build(theme, stats, up):
     t = THEMES[theme]
-    art = ascii_art(theme == "dark")
     p = []
     p.append('<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,\'SF Mono\',Menlo,monospace" '
              'width="985px" height="530px" font-size="16px">')
@@ -219,39 +218,34 @@ def build(theme, stats, up):
 text,tspan{{white-space:pre}}
 </style></defs>""")
     p.append(f'<rect width="985px" height="530px" fill="{t["bg"]}" rx="15" stroke="{t["border"]}" stroke-width="1"/>')
-    p.append(f'<text x="15" y="22" font-size="{ART_FS}px" fill="{t["ascii"]}">')
-    for i, line in enumerate(art):
-        p.append(f'<tspan x="15" y="{22 + i * ART_LH}" textLength="{ART_W}" lengthAdjust="spacingAndGlyphs">{line}</tspan>')
-    p.append("</text>")
-
-    p.append(f'<text x="390" y="30" fill="{t["text"]}">')
-    p.append(f'<tspan x="390" y="30"><tspan class="user">bob</tspan>@<tspan class="host">cermak</tspan> '
+    p.append(f'<text x="15" y="30" fill="{t["text"]}">')
+    p.append(f'<tspan x="15" y="30"><tspan class="user">bob</tspan>@<tspan class="host">cermak</tspan> '
              f'<tspan class="cc">{"-" * (LINE + 2 - 11)}</tspan></tspan>')
     y = 50
-    p.append(f'<tspan x="390" y="{y}" class="cc">. </tspan>')
+    p.append(f'<tspan x="15" y="{y}" class="cc">. </tspan>')
     y += 20
     for item in INFO:
         if item is None:
-            p.append(f'<tspan x="390" y="{y}" class="cc">. </tspan>')
+            p.append(f'<tspan x="15" y="{y}" class="cc">. </tspan>')
         else:
             k, v = item
             if k == "UPTIME":
                 k, v = ("Uptime", up) if up else ("Status", "Open for freelance projects")
-            p.append(f'<tspan x="390" y="{y}" class="cc">. </tspan>{row(k, v, LINE)}')
+            p.append(f'<tspan x="15" y="{y}" class="cc">. </tspan>{row(k, v, LINE)}')
         y += 20
-    p.append(f'<tspan x="390" y="{y}">- Contact <tspan class="cc">{"-" * (LINE + 2 - 10)}</tspan></tspan>')
+    p.append(f'<tspan x="15" y="{y}">- Contact <tspan class="cc">{"-" * (LINE + 2 - 10)}</tspan></tspan>')
     y += 20
     for k, v in CONTACT:
-        p.append(f'<tspan x="390" y="{y}" class="cc">. </tspan>{row(k, v, LINE)}')
+        p.append(f'<tspan x="15" y="{y}" class="cc">. </tspan>{row(k, v, LINE)}')
         y += 20
-    p.append(f'<tspan x="390" y="{y}" class="cc">. </tspan>')
+    p.append(f'<tspan x="15" y="{y}" class="cc">. </tspan>')
     y += 20
-    p.append(f'<tspan x="390" y="{y}">- GitHub Stats <tspan class="cc">{"-" * (LINE + 2 - 15)}</tspan></tspan>')
+    p.append(f'<tspan x="15" y="{y}">- GitHub Stats <tspan class="cc">{"-" * (LINE + 2 - 15)}</tspan></tspan>')
     y += 20
     for (k1, v1), (k2, v2) in [(("Repos", stats["repos"]), ("Stars", stats["stars"])),
                                (("Commits", stats["commits"]), ("Followers", stats["followers"])),
                                (("PRs", stats["prs"]), ("Issues", stats["issues"]))]:
-        p.append(f'<tspan x="390" y="{y}" class="cc">. </tspan>{row(k1, v1, 25)} | {row(k2, v2, 30)}')
+        p.append(f'<tspan x="15" y="{y}" class="cc">. </tspan>{row(k1, v1, 46)} | {row(k2, v2, 48)}')
         y += 20
     p.append("</text>")
     p.append("</svg>")
