@@ -2,7 +2,7 @@ name: Update Profile (Desk & Badge)
 
 on:
   schedule:
-    - cron: "7 * * * *" # every hour
+    - cron: "7,22,37,52 * * * *" # every 15 min
   workflow_dispatch:
   push:
     branches: [main]

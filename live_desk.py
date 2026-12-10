@@ -65,7 +65,9 @@ def generate(now=None, steaming=None):
 
     lamp = ('<circle cx="502" cy="154" r="7" fill="#e9f5b8"/>'
             '<path d="M488 156 L460 232 H548 L516 156Z" fill="#c5e384" opacity=".12"/>') if not day else ""
-    status = f"Status Desk | {now.strftime('%H:%M')} Prague"
+    h = now.hour
+    period = "morning" if 5 <= h < 12 else "afternoon" if 12 <= h < 17 else "evening" if 17 <= h < 22 else "night"
+    status = f"Status Desk | Prague, CZ | {period}"
     pushed = '<text x="580" y="40" font-family="monospace" font-size="11" fill="#8ab98f" text-anchor="end">[recently pushed, coffee is hot]</text>' if steaming else ""
 
     svg = f"""<svg width="600" height="300" viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg">
