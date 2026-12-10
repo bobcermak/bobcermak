@@ -1,17 +1,7 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="id_badge_dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="id_badge_light.svg">
-    <img src="id_badge_light.svg" width="100%" alt="Bob Čermák, neofetch profile" />
-  </picture>
-  <br/>
-
   <a href="https://bobcermak.cz" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:bob.cermak.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <!-- LinkedIn: dopln URL a odkomentuj
-  <a href="https://www.linkedin.com/in/TVOJE-URL" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  -->
-
+  <a href="https://www.linkedin.com/in/bob-%C4%8Derm%C3%A1k-0020ba376/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </div>
 
 ---
