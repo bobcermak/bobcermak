@@ -1,5 +1,7 @@
 <div align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="id_badge_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="id_badge_light.svg">
     <img src="id_badge_light.svg" width="100%" alt="Bob Čermák, neofetch profile" />
   </picture>
   <br/>
