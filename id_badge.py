@@ -1,11 +1,10 @@
 """Neofetch-style ID badge for the GitHub profile README (light + dark SVG).
 
-Runs in GitHub Actions. Photo for the halftone portrait:
+Runs in GitHub Actions. Photo for the ASCII portrait:
   1) photo.jpg in the repo root (best: plain background, face centered)
   2) otherwise your GitHub avatar
   3) otherwise a "BC" monogram
 """
-import base64
 import calendar
 import datetime
 import io
@@ -22,6 +21,8 @@ USER = "bobcermak"
 BIRTHDATE = None
 
 LINE = 58  # characters per info row
+# ASCII portrait grid: 72 x 55 chars in a 355 x 495 px box
+ART_COLS, ART_ROWS, ART_W, ART_LH, ART_FS = 72, 55, 355, 9, 8.2
 
 INFO = [
     ("OS", "Windows 11"),
@@ -135,14 +136,13 @@ def load_photo(dark):
     return monogram(dark)
 
 
-def halftone(dark, box_w=355, box_h=500, pitch=5):
-    """Face-cropped halftone portrait as a base64 PNG (dots sized by brightness)."""
+def portrait_ink(dark, cols, rows, aspect):
+    """Face crop + local contrast + faded background -> 'ink' 0..1 per cell."""
     img = load_photo(dark).convert("RGB")
     gray = cv2.cvtColor(np.array(img), cv2.COLOR_RGB2GRAY)
     H, W = gray.shape
 
     # 1) crop around the face (fallback: centre)
-    aspect = box_w / box_h
     try:
         faces = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml") \
             .detectMultiScale(gray, 1.1, 5, minSize=(W // 8, W // 8))
@@ -160,35 +160,39 @@ def halftone(dark, box_w=355, box_h=500, pitch=5):
     crop = gray[y0:y0 + int(ch), x0:x0 + int(cw)]
 
     # 2) local contrast, then fade the busy background with an oval mask
-    cols, rows = box_w // pitch, box_h // pitch
     crop = cv2.createCLAHE(clipLimit=2.5, tileGridSize=(4, 4)).apply(crop)
     small = cv2.resize(crop, (cols, rows), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+    small = np.searchsorted(np.sort(small.ravel()), small) / small.size  # histogram equalisation
     yy, xx = np.mgrid[0:rows, 0:cols]
     d = ((xx - cols / 2) / (cols * 0.46)) ** 2 + ((yy - rows * 0.45) / (rows * 0.5)) ** 2
     mask = np.clip(1.6 - d * 1.1, 0, 1)
-    small = np.clip((small - small.min()) / (np.ptp(small) + 1e-6), 0, 1)
-    ink = small if dark else 1 - small  # dark theme: light = big dots
-    ink = ink ** 1.15 * mask
+    ink = small if dark else 1 - small  # dark theme: light = dense chars
+    return ink ** (0.55 if dark else 0.8) * mask
 
-    # 3) draw dots (4x supersampled)
-    S = 4
+
+RAMP = " .:-=+*#%@"
+
+
+def ascii_art(dark, cols=ART_COLS, rows=ART_ROWS):
+    """ASCII portrait; denser chars are also drawn in a brighter colour so the face pops."""
+    ink = portrait_ink(dark, cols, rows, ART_W / (rows * ART_LH))
     t = THEMES["dark" if dark else "light"]
-    hexrgb = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))  # noqa: E731
-    canvas = Image.new("RGB", (box_w * S, box_h * S), hexrgb(t["bg"]))
-    dr = ImageDraw.Draw(canvas)
-    fg, hi = hexrgb(t["ascii"]), hexrgb(t["val"])
+    bands = [t["sep"], t["ascii"], t["val"]]
+    esc = {"<": "&lt;", ">": "&gt;", "&": "&amp;", " ": "&#160;"}
+    out = []
     for r in range(rows):
-        for c in range(cols):
-            v = float(ink[r, c])
-            if v < 0.06:
-                continue
-            rad = v * pitch * 0.62 * S
-            px, py = (c + 0.5) * pitch * S, (r + 0.5) * pitch * S
-            col = tuple(int(a + (b - a) * v) for a, b in zip(fg, hi))
-            dr.ellipse((px - rad, py - rad, px + rad, py + rad), fill=col)
-    canvas = canvas.resize((box_w, box_h), Image.Resampling.LANCZOS)
-    buf = io.BytesIO(); canvas.save(buf, "PNG")
-    return base64.b64encode(buf.getvalue()).decode()
+        parts, cur, buf = [], None, ""
+        for v in ink[r]:
+            ch = RAMP[min(int(v * len(RAMP)), len(RAMP) - 1)] if v >= 0.04 else " "
+            band = min(int(v * 3), 2)
+            if band != cur and buf:
+                parts.append(f'<tspan fill="{bands[cur]}">{buf}</tspan>'); buf = ""
+            cur = band
+            buf += esc.get(ch, ch)
+        if buf:
+            parts.append(f'<tspan fill="{bands[cur]}">{buf}</tspan>')
+        out.append("".join(parts))
+    return out
 
 
 def row(key, val, total):
@@ -205,7 +209,7 @@ def row(key, val, total):
 
 def build(theme, stats, up):
     t = THEMES[theme]
-    art = halftone(theme == "dark")
+    art = ascii_art(theme == "dark")
     p = []
     p.append('<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,\'SF Mono\',Menlo,monospace" '
              'width="985px" height="530px" font-size="16px">')
@@ -215,8 +219,10 @@ def build(theme, stats, up):
 text,tspan{{white-space:pre}}
 </style></defs>""")
     p.append(f'<rect width="985px" height="530px" fill="{t["bg"]}" rx="15" stroke="{t["border"]}" stroke-width="1"/>')
-    p.append('<clipPath id="pc"><rect x="15" y="15" width="355" height="500" rx="10"/></clipPath>')
-    p.append(f'<image x="15" y="15" width="355" height="500" clip-path="url(#pc)" href="data:image/png;base64,{art}"/>')
+    p.append(f'<text x="15" y="22" font-size="{ART_FS}px" fill="{t["ascii"]}">')
+    for i, line in enumerate(art):
+        p.append(f'<tspan x="15" y="{22 + i * ART_LH}" textLength="{ART_W}" lengthAdjust="spacingAndGlyphs">{line}</tspan>')
+    p.append("</text>")
 
     p.append(f'<text x="390" y="30" fill="{t["text"]}">')
     p.append(f'<tspan x="390" y="30"><tspan class="user">bob</tspan>@<tspan class="host">cermak</tspan> '
