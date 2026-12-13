@@ -36,7 +36,7 @@ INFO = [
     ("Languages.Real", "Czech, English"),
     None,
     ("Hobbies.Software", "AI agents, Raspberry Pi, UI"),
-    ("Hobbies.Real", "drones, snowboarding, Muay Thai"),
+    ("Hobbies.Real", "drones, snowboarding, muay thai"),
     None,
 ]
 CONTACT = [
