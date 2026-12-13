@@ -19,7 +19,7 @@ text,tspan{white-space:pre}
 <tspan x="15" y="230" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> .................................................................. </tspan><tspan class="value">Czech, English</tspan>
 <tspan x="15" y="250" class="cc">. </tspan>
 <tspan x="15" y="270" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Software</tspan>:<tspan class="cc"> ................................................... </tspan><tspan class="value">AI agents, Raspberry Pi, UI</tspan>
-<tspan x="15" y="290" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ................................................... </tspan><tspan class="value">drones, snowboarding, Muay Thai</tspan>
+<tspan x="15" y="290" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ................................................... </tspan><tspan class="value">drones, snowboarding, muay thai</tspan>
 <tspan x="15" y="310" class="cc">. </tspan>
 <tspan x="15" y="330">- Contact <tspan class="cc">-----------------------------------------------------------------------------------------</tspan></tspan>
 <tspan x="15" y="350" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ................................................................. </tspan><tspan class="value">bob.cermak.dev@gmail.com</tspan>
@@ -29,7 +29,7 @@ text,tspan{white-space:pre}
 <tspan x="15" y="430" class="cc">. </tspan>
 <tspan x="15" y="450">- GitHub Stats <tspan class="cc">------------------------------------------------------------------------------------</tspan></tspan>
 <tspan x="15" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">19</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">1</tspan>
-<tspan x="15" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">1,249</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">2</tspan>
+<tspan x="15" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">1,250</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">2</tspan>
 <tspan x="15" y="510" class="cc">. </tspan><tspan class="key">PRs</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">0</tspan> | <tspan class="key">Issues</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">38</tspan>
 </text>
 </svg>
