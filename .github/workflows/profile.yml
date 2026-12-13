@@ -44,6 +44,9 @@ jobs:
             echo "No changes."
             exit 0
           fi
+          # new ?v= in README so browsers and the GitHub app load the fresh images
+          sed -i -E "s/(id_badge_light|id_badge_dark|live_desk)\.svg(\?v=[0-9]+)?\"/\1.svg?v=$(date +%s)\"/g" README.md
+          git add README.md
           git commit -m "Update profile SVGs (desk & badge)"
           git pull --rebase origin main
           git push
