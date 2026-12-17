@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="id_badge_dark.svg?v=1797450832">
-    <source media="(prefers-color-scheme: light)" srcset="id_badge_light.svg?v=1797450832">
-    <img src="id_badge_light.svg?v=1797450832" width="100%" alt="Bob Čermák, neofetch profile" />
+    <source media="(prefers-color-scheme: dark)" srcset="id_badge_dark.svg?v=1797470639">
+    <source media="(prefers-color-scheme: light)" srcset="id_badge_light.svg?v=1797470639">
+    <img src="id_badge_light.svg?v=1797470639" width="100%" alt="Bob Čermák, neofetch profile" />
   </picture>
   <br/>
   <a href="https://bobcermak.cz" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Portfolio" /></a>
@@ -51,7 +51,7 @@ Full-stack developer and IT student from Liberec, Czechia. I turn ideas into rea
 
 <div align="center">
   <p><i>An auto-updating SVG with my current time in Prague. If the coffee is steaming, I recently pushed code!</i></p>
-  <img src="live_desk.svg?v=1797450832" width="600" alt="Live Developer Desk" />
+  <img src="live_desk.svg?v=1797470639" width="600" alt="Live Developer Desk" />
 </div>
 
 ---
