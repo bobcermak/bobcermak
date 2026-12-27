@@ -33,7 +33,7 @@
   
   <rect x="470" y="218" width="26" height="6" rx="3" fill="#cfe0cb"/>
 
-  <text x="580" y="22" font-family="monospace" font-size="12" fill="#5f7a64" text-anchor="end">Status Desk | Prague, CZ | morning</text>
+  <text x="580" y="22" font-family="monospace" font-size="12" fill="#5f7a64" text-anchor="end">Status Desk | Prague, CZ | afternoon</text>
   
   </g>
   <rect x=".5" y=".5" width="599" height="299" rx="17.5" fill="none" stroke="#dbe8d8"/>
