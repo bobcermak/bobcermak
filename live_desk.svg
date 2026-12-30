@@ -33,7 +33,7 @@
   <circle cx="502" cy="154" r="7" fill="#e9f5b8"/><path d="M488 156 L460 232 H548 L516 156Z" fill="#c5e384" opacity=".12"/>
   <rect x="470" y="218" width="26" height="6" rx="3" fill="#2c4434"/>
 
-  <text x="580" y="22" font-family="monospace" font-size="12" fill="#7f9a84" text-anchor="end">Status Desk | Prague, CZ | evening</text>
+  <text x="580" y="22" font-family="monospace" font-size="12" fill="#7f9a84" text-anchor="end">Status Desk | Prague, CZ | night</text>
   
   </g>
   <rect x=".5" y=".5" width="599" height="299" rx="17.5" fill="none" stroke="#22302a"/>
